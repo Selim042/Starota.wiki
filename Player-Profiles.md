@@ -4,6 +4,8 @@ Player profiles are a feature of Starota that allows players to easily share som
 Your profile will be default show your team logo, but if you also have a trainer card setup on [TheSilphRoad.com](http://thesilphroad.com/), it will instead show your avatar from your card and a link to your card.  If you are a patron of Starota, it will also show your patron tier.
 ![Player Profile Sample](http://assets.myles-selim.us/starota/wiki/player_profile.png)
 
+Player profiles can be disabled with the "Player Profile" module.
+
 ## Commands
 
 _all sample commands use the default command prefix, `.`_
