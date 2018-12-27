@@ -6,3 +6,4 @@ Current Features:
 * [Tradeboard](https://github.com/Selim042/Starota/wiki/Tradeboard)
 * [Lua](https://github.com/Selim042/Starota/wiki/Lua)
 * [Leaderboards](https://github.com/Selim042/Starota/wiki/Leaderboards)
+* [PvP](https://github.com/Selim042/Starota/wiki/PvP)
