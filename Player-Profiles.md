@@ -5,7 +5,7 @@ Your profile will be default show your team logo, but if you also have a trainer
 
 ![Player Profile Sample](http://assets.myles-selim.us/starota/wiki/player_profile.png)
 
-Player profiles can be disabled with the "Player Profile" module.
+Player profiles can be disabled with the "PlayerProfile" module.
 
 ## Commands
 
