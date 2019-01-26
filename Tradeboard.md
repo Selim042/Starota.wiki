@@ -1,18 +1,11 @@
-## About
-The tradeboard allows users to list Pokemon they are either looking for or would like to get in a trade.  When posting a trade, you can specify if the Pokemon is shiny (if released), has legacy moves, or a specific form (Kanotian vs Alolan, sunny vs rainy vs snowy vs normal Castform, etc) as well as genders.
-
-If the poster of the trade has their trainer code on their profile, it will also be displayed on the trade.
-
-![Trade](http://assets.myles-selim.us/starota/wiki/trade.png)
-
-The tradeboard can be disabled with the "Tradeboard" module and depends on the "Player Profiles" module.
+## About Tradeboard
 
 ## Commands
 
 _all sample commands use the default command prefix, `.`_
 
 ---
-### Tradeboard Help
+### tradeboardHelp
 
 **Usage**: .tradeboardHelp
 
@@ -25,7 +18,7 @@ _all sample commands use the default command prefix, `.`_
 **Module**: Tradeboard
 
 ---
-### For Trade
+### forTrade
 
 **Usage**: .forTrade [pokemon] <form> <shiny> <gender>
 
@@ -36,7 +29,7 @@ _all sample commands use the default command prefix, `.`_
 **Module**: Tradeboard
 
 ---
-### Get User Trades
+### getUserTrades
 
 **Usage**: .getUserTrades <target>
 
@@ -47,7 +40,7 @@ _all sample commands use the default command prefix, `.`_
 **Module**: Tradeboard
 
 ---
-### Find Trade
+### findTrade
 
 **Usage**: .findTrade [pokemon] <form> <shiny> <gender>
 
@@ -58,7 +51,7 @@ _all sample commands use the default command prefix, `.`_
 **Module**: Tradeboard
 
 ---
-### Get Trade
+### getTrade
 
 **Usage**: .getTrade [tradeId]
 
@@ -69,7 +62,7 @@ _all sample commands use the default command prefix, `.`_
 **Module**: Tradeboard
 
 ---
-### Looking For
+### lookingFor
 
 **Usage**: .lookingFor [pokemon] <form> <shiny> <gender>
 
@@ -80,7 +73,7 @@ _all sample commands use the default command prefix, `.`_
 **Module**: Tradeboard
 
 ---
-### Remove Trade
+### removeTrade
 
 **Usage**: .removeTrade [postId]
 

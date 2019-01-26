@@ -1,18 +1,11 @@
-## About
-Leaderboards allow server owners to create custom leaderboards that their users can compete on for various things like total XP, level, Pokedex completion, pretty much anything that can be tracked by a number, either incrementing or decrementing.
-
-![Leaderboard](http://assets.myles-selim.us/starota/wiki/leaderboard.png)
-
-![Leaderboard Options](http://assets.myles-selim.us/starota/wiki/leaderboard_options.png)
-
-Leaderboards can be disabled with the "Leaderboards" module and depends on the "Player Profiles" module.
+## About Leaderboards
 
 ## Commands
 
 _all sample commands use the default command prefix, `.`_
 
 ---
-### Edit Leaderboard
+### editLeaderboard
 
 **Usage**: .editLeaderboard [leaderboard] [optionName] [optionValue]
 
@@ -22,10 +15,12 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Leaderboard
 
+**Module**: Leaderboards
+
 **Required Permission to Use**: ADMINISTRATOR
 
 ---
-### Update Leaderboard
+### updateLeaderboard
 
 **Usage**: .updateLeaderboard [tradeboard] [value]
 
@@ -35,8 +30,10 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Leaderboard
 
+**Module**: Leaderboards
+
 ---
-### New Leaderboard
+### newLeaderboard
 
 **Usage**: .newLeaderboard [leaderboard]
 
@@ -46,10 +43,12 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Leaderboard
 
+**Module**: Leaderboards
+
 **Required Permission to Use**: ADMINISTRATOR
 
 ---
-### Get Leaderboard
+### getLeaderboard
 
 **Usage**: .getLeaderboard [leaderboard] <page>
 
@@ -59,8 +58,10 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Leaderboard
 
+**Module**: Leaderboards
+
 ---
-### List Leaderboards
+### listLeaderboards
 
 **Usage**: .listLeaderboards
 
@@ -69,5 +70,7 @@ _all sample commands use the default command prefix, `.`_
 **Aliases**: _listLb_
 
 **Category**: Leaderboard
+
+**Module**: Leaderboards
 
 ---

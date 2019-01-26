@@ -1,14 +1,11 @@
-## About
-Starota has commands that helps coordinate PvP battles by allowing users to list themselves as "battle ready".
-
-PvP commands can be disabled with the "PvP" module and depends on the "Player Profile" module.
+## About PvP
 
 ## Commands
 
 _all sample commands use the default command prefix, `.`_
 
 ---
-### Battle Ready
+### battleReady
 
 **Usage**: .battleReady <time>
 
@@ -16,8 +13,10 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: PvP
 
+**Module**: PvP
+
 ---
-### Not Ready
+### notReady
 
 **Usage**: .notReady
 
@@ -25,13 +24,17 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: PvP
 
+**Module**: PvP
+
 ---
-### Find Battles
+### findBattles
 
 **Usage**: .findBattles
 
 **Description**: Lists all users that are battle ready.
 
 **Category**: PvP
+
+**Module**: PvP
 
 ---

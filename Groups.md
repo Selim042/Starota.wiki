@@ -1,14 +1,11 @@
-## About
-The groups feature lets server owners specify roles that users can "self-assign" to themselves and leave at will.
-
-Groups can be disabled with the "Groups" module.
+## About Groups
 
 ## Commands
 
 _all sample commands use the default command prefix, `.`_
 
 ---
-### Get Groups
+### getGroups
 
 **Usage**: .getGroups
 
@@ -16,8 +13,10 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Groups
 
+**Module**: Groups
+
 ---
-### Add Group
+### addGroup
 
 **Usage**: .addGroup
 
@@ -27,8 +26,10 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Groups
 
+**Module**: Groups
+
 ---
-### Remove Group
+### removeGroup
 
 **Usage**: .removeGroup
 
@@ -38,14 +39,18 @@ _all sample commands use the default command prefix, `.`_
 
 **Category**: Groups
 
+**Module**: Groups
+
 ---
-### Set As Group
+### setAsGroup
 
 **Usage**: .setAsGroup
 
 **Description**: Sets the target role to a group.
 
 **Category**: Groups
+
+**Module**: Groups
 
 **Required Permission to Use**: ADMINISTRATOR
 
