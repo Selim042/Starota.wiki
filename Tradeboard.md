@@ -1,4 +1,9 @@
 ## About Tradeboard
+The tradeboard allows users to list Pokemon they are either looking for or would like to get in a trade.  When posting a trade, you can specify if the Pokemon is shiny (if released), has legacy moves, or a specific form (Kanotian vs Alolan, sunny vs rainy vs snowy vs normal Castform, etc) as well as genders.
+
+If the poster of the trade has their trainer code on their profile, it will also be displayed on the trade.
+
+![Trade](http://assets.myles-selim.us/starota/wiki/trade.png)
 
 ## Commands
 

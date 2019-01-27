@@ -1,4 +1,9 @@
 ## About Leaderboards
+Leaderboards allow server owners to create custom leaderboards that their users can compete on for various things like total XP, level, Pokedex completion, pretty much anything that can be tracked by a number, either incrementing or decrementing.
+
+![Leaderboard](http://assets.myles-selim.us/starota/wiki/leaderboard.png)
+
+![Leaderboard Options](http://assets.myles-selim.us/starota/wiki/leaderboard_options.png)
 
 ## Commands
 

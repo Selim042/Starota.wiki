@@ -1,4 +1,5 @@
 ## About Groups
+The groups feature lets server owners specify roles that users can "self-assign" to themselves and leave at will.
 
 ## Commands
 

@@ -1,4 +1,9 @@
 ## About Player Profiles
+Player profiles are a feature of Starota that allows players to easily share some information about themselves with the community.  Profiles can show such features as your Pokemon Go username, level, and team, as well as optionally your real name, trainer code, and alternate accounts.
+
+Your profile will be default show your team logo, but if you also have a trainer card setup on [TheSilphRoad.com](http://thesilphroad.com/), it will instead show your avatar from your card and a link to your card.  If you are a patron of Starota, it will also show your patron tier.
+
+![Player Profile Sample](http://assets.myles-selim.us/starota/wiki/player_profile.png)
 
 ## Commands
 

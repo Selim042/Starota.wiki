@@ -1,4 +1,5 @@
 ## About PvP
+Starota has commands that helps coordinate PvP battles by allowing users to list themselves as "battle ready".
 
 ## Commands
 
