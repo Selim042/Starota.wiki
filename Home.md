@@ -11,4 +11,4 @@ Current Modules:
 * [PvP](https://github.com/Selim042/Starota/wiki/PvP)
 * [Pokedex](https://github.com/Selim042/Starota/wiki/Pokedex)
 * [Silph Road](https://github.com/Selim042/Starota/wiki/SilphRoad)
-* [H T TP](https://github.com/Selim042/Starota/wiki/HTTP)
+* [HTTP](https://github.com/Selim042/Starota/wiki/HTTP)

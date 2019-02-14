@@ -27,6 +27,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Usage**: .updateProfile [level/trainerCode/realName/alt] [value]
 
+**Admin Usage**: .updateProfile [level/trainerCode/realName/alt] [value]
+
 **Description**: Update parts of your profile.
 
 **Category**: Profiles
