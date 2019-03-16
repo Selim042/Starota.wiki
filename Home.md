@@ -12,3 +12,4 @@ Current Modules:
 * [Pokedex](https://github.com/Selim042/Starota/wiki/Pokedex)
 * [Silph Road](https://github.com/Selim042/Starota/wiki/SilphRoad)
 * [HTTP](https://github.com/Selim042/Starota/wiki/HTTP)
+* [Webhooks](https://github.com/Selim042/Starota/wiki/Webhooks)
