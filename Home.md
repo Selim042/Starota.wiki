@@ -13,3 +13,4 @@ Current Modules:
 * [Silph Road](https://github.com/Selim042/Starota/wiki/SilphRoad)
 * [HTTP](https://github.com/Selim042/Starota/wiki/HTTP)
 * [Webhooks](https://github.com/Selim042/Starota/wiki/Webhooks)
+* [Search](https://github.com/Selim042/Starota/wiki/Search)
