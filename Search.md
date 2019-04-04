@@ -15,44 +15,44 @@ _all sample commands use the default command prefix, `.`_
 Search Operators:
 ```
  - extreme
- - water
- - gen1
- - snow
- - shiny, shinyable
- - steel
- - bug
- - clear_sunny
- - cloudy
- - fairy
- - party_cloudy
- - windy
- - gen5
- - normal
- - ice
- - gen3
- - fire
- - gen2
- - ghost
  - gen6
- - available
- - baby
- - poison
- - canTrade, tradable, trade
- - electric
- - psychic
- - gen7
- - fighting
- - gen4
- - legend, legendary
- - flying
- - dark
- - ground
- - rock
- - mythic, mythical
+ - normal
+ - steel
+ - cloudy
  - starter
+ - baby
+ - ground
+ - ghost
  - rain
  - grass
+ - gen3
+ - mythic, mythical
+ - psychic
+ - fairy
+ - gen7
+ - bug
+ - gen1
+ - gen5
+ - gen2
+ - available
+ - snow
+ - electric
+ - flying
+ - clear_sunny
+ - ice
+ - windy
  - dragon
+ - legend, legendary
+ - shiny, shinyable
+ - rock
+ - gen4
+ - fighting
+ - dark
+ - fire
+ - canTrade, tradable, trade
+ - water
+ - poison
+ - party_cloudy
  - fog
 
 ```
@@ -61,4 +61,10 @@ Search Operators:
 
 **Module**: Search
 
+**Requried Channel Permissions to Use**:
+ - ADD_REACTIONS
+ - SEND_MESSAGES
+ - MANAGE_MESSAGES
+ - EMBED_LINKS
+ - USE_EXTERNAL_EMOJIS
 ---

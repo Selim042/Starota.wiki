@@ -22,6 +22,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Required Permission to Use**: ADMINISTRATOR
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---
 ### updateProfile
 
@@ -35,6 +37,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PlayerProfiles
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---
 ### profile
 
@@ -46,6 +50,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PlayerProfiles
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### sregister
 
@@ -57,6 +64,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PlayerProfiles
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---
 ### getProfilelessPlayers
 
@@ -70,6 +79,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Required Permission to Use**: ADMINISTRATOR
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### profileHelp
 
@@ -81,4 +93,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PlayerProfiles
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---

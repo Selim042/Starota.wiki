@@ -17,4 +17,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: SilphRoad
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
+ - USE_EXTERNAL_EMOJIS
 ---

@@ -22,6 +22,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### forTrade
 
@@ -33,6 +36,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### getUserTrades
 
@@ -44,6 +50,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### findTrade
 
@@ -55,6 +64,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### getTrade
 
@@ -66,6 +78,12 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - ADD_REACTIONS
+ - SEND_MESSAGES
+ - MANAGE_MESSAGES
+ - EMBED_LINKS
+ - USE_EXTERNAL_EMOJIS
 ---
 ### lookingFor
 
@@ -77,6 +95,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### removeTrade
 
@@ -88,4 +109,6 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---

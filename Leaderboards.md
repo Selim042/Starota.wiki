@@ -24,6 +24,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Required Permission to Use**: ADMINISTRATOR
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### updateLeaderboard
 
@@ -37,6 +40,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Leaderboards
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---
 ### newLeaderboard
 
@@ -52,6 +57,8 @@ _all sample commands use the default command prefix, `.`_
 
 **Required Permission to Use**: ADMINISTRATOR
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---
 ### getLeaderboard
 
@@ -65,6 +72,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Leaderboards
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---
 ### listLeaderboards
 
@@ -78,4 +88,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Leaderboards
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
+ - EMBED_LINKS
 ---

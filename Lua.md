@@ -20,4 +20,6 @@ _all sample commands use the default command prefix, `.`_
 
 **Required Permission to Use**: ADMINISTRATOR
 
+**Requried Channel Permissions to Use**:
+ - SEND_MESSAGES
 ---
