@@ -24,6 +24,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Requried Channel Permissions to Use**:
  - SEND_MESSAGES
+ - MANAGE_MESSAGES
+ - EMBED_LINKS
+ - MANAGE_ROLES
 ---
 ### updateProfile
 
@@ -66,6 +69,9 @@ _all sample commands use the default command prefix, `.`_
 
 **Requried Channel Permissions to Use**:
  - SEND_MESSAGES
+ - MANAGE_MESSAGES
+ - EMBED_LINKS
+ - MANAGE_ROLES
 ---
 ### getProfilelessPlayers
 
