@@ -14,46 +14,46 @@ _all sample commands use the default command prefix, `.`_
 
 Search Operators:
 ```
+ - cloudy
+ - available
+ - snow
  - starter
- - gen7
- - flying
- - rain
- - gen5
- - water
- - grass
- - ice
- - fog
  - ghost
- - legend, legendary
- - electric
- - fairy
- - gen2
- - steel
- - gen3
- - shiny, shinyable
+ - flying
  - fire
  - ground
- - available
- - extreme
- - cloudy
- - gen1
- - rock
- - clear_sunny
- - gen4
- - normal
- - mythic, mythical
- - party_cloudy
- - snow
- - windy
- - fighting
- - baby
- - poison
  - psychic
- - bug
  - dragon
  - dark
+ - rain
+ - gen1
+ - shiny, shinyable
+ - fairy
  - gen6
+ - gen7
+ - gen5
+ - normal
+ - gen4
+ - ice
+ - clear_sunny
+ - baby
+ - electric
+ - party_cloudy
+ - mythic, mythical
+ - windy
+ - rock
+ - grass
+ - bug
  - canTrade, tradable, trade
+ - poison
+ - steel
+ - extreme
+ - fog
+ - fighting
+ - water
+ - legend, legendary
+ - gen3
+ - gen2
 
 ```
 
