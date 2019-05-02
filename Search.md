@@ -10,53 +10,53 @@ _all sample commands use the default command prefix, `.`_
 
 **Usage**: .searchPoke <searchTerms>
 
-**Description**: Searches Pokedex information.
+**Description**: Searches Pokedex information._
 
 Search Operators:
 ```
+ - clear_sunny
+ - shiny, shinyable
+ - poison
+ - ice
+ - ground
+ - extreme
+ - gen6
+ - fog
+ - bug
+ - canTrade, tradable, trade
+ - water
+ - gen4
  - snow
  - legend, legendary
- - ground
- - dragon
- - rock
- - rain
- - gen2
- - ghost
- - clear_sunny
- - cloudy
- - mythic, mythical
- - grass
- - gen1
- - starter
- - fire
- - fairy
- - baby
- - gen5
- - extreme
- - poison
- - flying
- - gen7
- - gen4
- - gen6
- - available
  - item
- - ice
- - bug
- - steel
- - party_cloudy
- - fighting
- - electric
- - water
- - normal
- - psychic
- - fog
  - dark
- - windy
+ - mythic, mythical
+ - gen1
+ - fairy
+ - flying
+ - fighting
  - gen3
- - shiny, shinyable
- - canTrade, tradable, trade
+ - gen5
+ - gen2
+ - starter
+ - psychic
+ - rock
+ - ghost
+ - normal
+ - grass
+ - fire
+ - baby
+ - electric
+ - gen7
+ - rain
+ - party_cloudy
+ - dragon
+ - cloudy
+ - windy
+ - available
+ - steel
 
-```
+```_
 
 **Category**: Search
 
@@ -69,19 +69,22 @@ Search Operators:
  - EMBED_LINKS
  - USE_EXTERNAL_EMOJIS
 ---
-### searchEvent
+### searchEvents
 
-**Usage**: .searchEvent <searchTerms>
+**Usage**: .searchEvents <searchTerms>
 
-**Description**: Searches event information.
+**Description**: Searches event information._
 
 Search Operators:
 ```
- - raidOriented, raidFocused
- - raidsChanged, bossesChanged
  - long, longTerm
+ - raidsChanged, bossesChanged
+ - raidOriented, raidFocused
+ - specialResearch
 
-```
+```_
+
+**Aliases**: _searchEvent_
 
 **Category**: Search
 
