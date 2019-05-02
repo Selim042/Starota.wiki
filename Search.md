@@ -14,46 +14,72 @@ _all sample commands use the default command prefix, `.`_
 
 Search Operators:
 ```
- - psychic
- - dark
- - fairy
- - gen6
- - grass
- - baby
- - available
- - legend, legendary
- - electric
- - gen5
- - canTrade, tradable, trade
- - gen2
- - gen4
- - party_cloudy
- - dragon
- - starter
  - snow
- - fog
- - gen1
- - fire
- - extreme
- - bug
- - cloudy
- - gen3
- - rain
- - mythic, mythical
- - normal
- - flying
- - ghost
+ - legend, legendary
  - ground
- - ice
- - gen7
- - clear_sunny
- - shiny, shinyable
- - steel
+ - dragon
  - rock
- - fighting
- - water
+ - rain
+ - gen2
+ - ghost
+ - clear_sunny
+ - cloudy
+ - mythic, mythical
+ - grass
+ - gen1
+ - starter
+ - fire
+ - fairy
+ - baby
+ - gen5
+ - extreme
  - poison
+ - flying
+ - gen7
+ - gen4
+ - gen6
+ - available
+ - item
+ - ice
+ - bug
+ - steel
+ - party_cloudy
+ - fighting
+ - electric
+ - water
+ - normal
+ - psychic
+ - fog
+ - dark
  - windy
+ - gen3
+ - shiny, shinyable
+ - canTrade, tradable, trade
+
+```
+
+**Category**: Search
+
+**Module**: Search
+
+**Requried Channel Permissions to Use**:
+ - ADD_REACTIONS
+ - SEND_MESSAGES
+ - MANAGE_MESSAGES
+ - EMBED_LINKS
+ - USE_EXTERNAL_EMOJIS
+---
+### searchEvent
+
+**Usage**: .searchEvent <searchTerms>
+
+**Description**: Searches event information.
+
+Search Operators:
+```
+ - raidOriented, raidFocused
+ - raidsChanged, bossesChanged
+ - long, longTerm
 
 ```
 
