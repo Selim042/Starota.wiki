@@ -16,7 +16,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Groups
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---
@@ -32,7 +32,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Groups
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
 ---
 ### removeGroup
@@ -47,7 +47,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Groups
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
 ---
 ### setAsGroup
@@ -62,6 +62,6 @@ _all sample commands use the default command prefix, `.`_
 
 **Required Permission to Use**: ADMINISTRATOR
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
 ---

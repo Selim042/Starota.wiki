@@ -16,7 +16,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PvP
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
 ---
 ### notReady
@@ -29,7 +29,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PvP
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
 ---
 ### findBattles
@@ -42,7 +42,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: PvP
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---

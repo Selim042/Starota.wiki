@@ -22,7 +22,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---
@@ -36,7 +36,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---
@@ -50,7 +50,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---
@@ -64,7 +64,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---
@@ -78,7 +78,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - ADD_REACTIONS
  - SEND_MESSAGES
  - MANAGE_MESSAGES
@@ -95,7 +95,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
  - EMBED_LINKS
 ---
@@ -109,6 +109,6 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Tradeboard
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - SEND_MESSAGES
 ---

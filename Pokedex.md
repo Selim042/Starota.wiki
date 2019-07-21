@@ -17,7 +17,7 @@ _all sample commands use the default command prefix, `.`_
 
 **Module**: Pokedex
 
-**Requried Channel Permissions to Use**:
+**Requried Channel Permission to Use**:
  - ADD_REACTIONS
  - SEND_MESSAGES
  - MANAGE_MESSAGES
