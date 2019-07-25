@@ -14,47 +14,47 @@ _all sample commands use the default command prefix, `.`_
 
 Search Operators:
 ```
- - canTrade, tradable, trade
- - available
- - psychic
- - snow
- - gen4
+ - ghost
+ - gen6
+ - mythic, mythical
+ - water
+ - fire
+ - clear_sunny
+ - extreme
+ - item
+ - ground
+ - party_cloudy
  - gen1
- - gen3
- - legend, legendary
+ - rain
+ - grass
+ - bug
  - fog
  - starter
- - windy
- - ground
- - steel
- - dragon
- - fire
- - dark
- - gen5
- - gen2
- - cloudy
- - item
+ - gen4
+ - snow
  - shiny, shinyable
- - fighting
- - extreme
- - rain
- - normal
  - electric
- - fairy
- - gen6
- - grass
- - party_cloudy
- - gen7
- - clear_sunny
- - water
- - flying
- - mythic, mythical
- - baby
  - ice
- - poison
- - ghost
+ - gen3
+ - psychic
+ - available
+ - gen2
+ - flying
+ - windy
+ - legend, legendary
+ - canTrade, tradable, trade
+ - baby
+ - dragon
+ - dark
+ - normal
  - rock
- - bug
+ - gen5
+ - gen7
+ - cloudy
+ - fighting
+ - steel
+ - fairy
+ - poison
 
 ```_
 
@@ -77,10 +77,10 @@ Search Operators:
 
 Search Operators:
 ```
- - long, longTerm
  - raidsChanged, bossesChanged
  - specialResearch
  - raidOriented, raidFocused
+ - long, longTerm
 
 ```_
 
